@@ -1,0 +1,8 @@
+dataset: CIFAR10
+
+# MLP model parameters
+x_dim: 3072
+h_dim1: 512
+h_dim2: 256
+z_dim: 8
+

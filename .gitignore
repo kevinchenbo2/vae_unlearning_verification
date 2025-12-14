@@ -1,0 +1,40 @@
+.DS_Store
+
+*/models/*
+*/checkpoints/*
+*/results/*
+*/logs/*
+*/wandb/*
+*/cache/*
+*/dataset/*
+*/classifier_ckpts/*
+*/figures/*
+*/archive/*
+*.png
+
+**/vae/cifar10_data/*
+
+*/__pycache__/*
+*/.vscode/*
+*/.ipynb_checkpoints/*
+*/_cache_*/*
+*/.zip/*
+*/.npz/*
+*/.pkl/*
+*/.pt/*
+*/.pth/*
+*/.ipynb/*
+
+*/stable-diffusion-v1-4/*
+*/stable-diffusion-v-1-4-original/*
+
+sd/
+
+# Virtual environment
+venv/
+
+# Classifier unlearn experiments (not relevant to VAE/formal verification)
+classifier_unlearn/
+
+# Generated reports
+vae/ADVERSARIAL_ATTACK_REPORT.md
